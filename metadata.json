@@ -1,0 +1,5 @@
+{
+  "name": "StonksAI",
+  "description": "A stock market tool providing news, a community forum, and an investment simulator. Designed with a clean, modern UI for financial enthusiasts.",
+  "requestFramePermissions": []
+}
